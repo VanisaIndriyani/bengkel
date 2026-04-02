@@ -119,6 +119,13 @@
             const jumlahInput = row.querySelector('.jumlah-input');
             const subtotalInput = row.querySelector('.subtotal-input');
 
+            if (!select.value) {
+                hargaInput.value = formatRupiah(0);
+                subtotalInput.value = formatRupiah(0);
+                calculateTotal();
+                return;
+            }
+
             const option = select.options[select.selectedIndex];
             const harga = parseInt(option.dataset.harga) || 0;
             const stok = parseInt(option.dataset.stok) || 0;
