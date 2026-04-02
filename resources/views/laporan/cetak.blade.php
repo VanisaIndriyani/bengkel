@@ -108,7 +108,7 @@
                 <td class="fw-bold text-maroon">{{ $trx->no_transaksi }}</td>
                 <td class="text-center">{{ date('d/m/Y', strtotime($trx->tanggal)) }}</td>
                 <td>{{ $trx->pelanggan->nama_pelanggan ?? 'Umum' }}</td>
-                <td>{{ $trx->user->name }}</td>
+                <td>{{ $trx->nama_kasir }}</td>
                 <td class="text-end fw-bold">Rp {{ number_format($trx->total_harga, 0, ',', '.') }}</td>
             </tr>
             @php $total += $trx->total_harga; @endphp

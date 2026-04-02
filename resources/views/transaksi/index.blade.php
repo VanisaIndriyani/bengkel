@@ -28,7 +28,7 @@
                     <td>{{ $trx->tanggal }}</td>
                     <td>{{ $trx->pelanggan->nama_pelanggan ?? 'Umum' }}</td>
                     <td>Rp {{ number_format($trx->total_harga, 0, ',', '.') }}</td>
-                    <td>{{ $trx->user->name }}</td>
+                    <td>{{ $trx->nama_kasir }}</td>
                     <td>
                         <div class="btn-group">
                             <a href="{{ route('transaksi.show', $trx->id) }}" class="btn btn-sm btn-outline-secondary">

@@ -9,15 +9,22 @@
             <form action="{{ route('transaksi.store') }}" method="POST" id="transaksiForm">
                 @csrf
                 <div class="row mb-4">
-                    <div class="col-md-4">
+                    <div class="col-md-3">
                         <label class="form-label fw-bold">No Transaksi</label>
                         <input type="text" class="form-control bg-light" value="{{ $no_transaksi }}" readonly>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-3">
                         <label class="form-label fw-bold">Tanggal</label>
                         <input type="text" class="form-control bg-light" value="{{ date('d/m/Y') }}" readonly>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-3">
+                        <label for="nama_kasir" class="form-label fw-bold">Nama Kasir</label>
+                        <input type="text" name="nama_kasir" id="nama_kasir" class="form-control @error('nama_kasir') is-invalid @enderror" placeholder="Masukkan nama kasir" value="{{ old('nama_kasir') }}" required>
+                        @error('nama_kasir')
+                            <div class="invalid-feedback">{{ $message }}</div>
+                        @enderror
+                    </div>
+                    <div class="col-md-3">
                         <label for="pelanggan_id" class="form-label fw-bold">Pelanggan (Opsional)</label>
                         <select name="pelanggan_id" id="pelanggan_id" class="form-select">
                             <option value="">-- Umum --</option>

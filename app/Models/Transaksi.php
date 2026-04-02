@@ -9,6 +9,7 @@ class Transaksi extends Model
     protected $fillable = [
         'user_id',
         'pelanggan_id',
+        'nama_kasir',
         'no_transaksi',
         'tanggal',
         'total_harga',

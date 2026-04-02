@@ -50,7 +50,7 @@
         No: {{ $transaksi->no_transaksi }}<br>
         Tgl: {{ $transaksi->tanggal }}<br>
         Plg: {{ $transaksi->pelanggan->nama_pelanggan ?? 'Umum' }}<br>
-        Ksr: {{ $transaksi->user->name }}
+        Ksr: {{ $transaksi->nama_kasir }}
     </div>
 
     <div class="divider"></div>

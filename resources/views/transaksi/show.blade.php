@@ -27,7 +27,7 @@
                     <p class="text-muted small mb-1">Pelanggan</p>
                     <h6 class="fw-bold mb-3">{{ $transaksi->pelanggan->nama_pelanggan ?? 'Umum' }}</h6>
                     <p class="text-muted small mb-1">Kasir</p>
-                    <h6 class="fw-bold mb-0">{{ $transaksi->user->name }}</h6>
+                    <h6 class="fw-bold mb-0">{{ $transaksi->nama_kasir }}</h6>
                 </div>
                 <div class="col-md-4 text-md-end">
                     <p class="text-muted small mb-1">Total Pembayaran</p>

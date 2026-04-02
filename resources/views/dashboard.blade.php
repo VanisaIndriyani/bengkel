@@ -158,7 +158,7 @@
                                         </div>
                                     </td>
                                     <td class="fw-bold">Rp {{ number_format($trx->total_harga, 0, ',', '.') }}</td>
-                                    <td class="small">{{ $trx->user->name }}</td>
+                                    <td class="small">{{ $trx->nama_kasir }}</td>
                                     <td class="text-end">
                                         <a href="{{ route('transaksi.show', $trx->id) }}" class="btn btn-icon-sm bg-soft-maroon text-maroon rounded-3">
                                             <i class="fas fa-eye"></i>

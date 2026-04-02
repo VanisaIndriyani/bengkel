@@ -30,6 +30,7 @@ class TransaksiController extends Controller
     public function store(Request $request)
     {
         $request->validate([
+            'nama_kasir' => 'required|string|max:255',
             'pelanggan_id' => 'nullable|exists:pelanggans,id',
             'barang_id' => 'required|array',
             'barang_id.*' => 'exists:barangs,id',
@@ -67,6 +68,7 @@ class TransaksiController extends Controller
 
             $transaksi = Transaksi::create([
                 'user_id' => Auth::id(),
+                'nama_kasir' => $request->nama_kasir,
                 'pelanggan_id' => $request->pelanggan_id,
                 'no_transaksi' => 'TRX-' . date('Ymd') . '-' . (Transaksi::count() + 1),
                 'tanggal' => date('Y-m-d'),
